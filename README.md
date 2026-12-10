@@ -1,7 +1,7 @@
 # Infotain Me fuel prices
 
 One small file, [`prices.json`](prices.json), with today's retail fuel prices, updated every
-morning by a scheduled GitHub Actions job. The [Infotain Me](https://github.com/sapremdonda) app
+morning by a scheduled GitHub Actions job. The [Infotain Me](https://dondasoftworks.com/apps/infotain-me/) app
 downloads the whole file, so no one learns which city you look at.
 
 **Source:** official retail selling prices for Delhi, Mumbai, Chennai and Kolkata, from the daily
